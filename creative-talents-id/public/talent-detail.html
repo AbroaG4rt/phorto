@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andi Surya - Profile | Creative Photographer Talent Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Profile Specific Styles */
+        .profile-hero {
+            height: 60vh;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .profile-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, var(--color-bg), transparent);
+        }
+
+        .profile-header-content {
+            position: relative;
+            z-index: 2;
+            padding-bottom: var(--spacing-lg);
+            width: 100%;
+        }
+
+        .profile-stats {
+            display: flex;
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-md);
+        }
+
+        .stat-item h4 {
+            font-size: 2rem;
+            color: var(--color-accent);
+            margin-bottom: 0;
+        }
+
+        .stat-item p {
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: var(--spacing-lg);
+        }
+
+        .portfolio-item {
+            height: 300px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-medium);
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">CPTI</div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">CPTI.</a>
+            <div class="nav-links">
+                <a href="talents.html">Talents</a>
+                <a href="blog.html">Blog</a>
+                <a href="index.html#about">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Hero -->
+    <header class="profile-hero" style="background-image: url('assets/images/placeholder.svg');">
+        <div class="container">
+            <div class="profile-header-content">
+                <h1 style="font-size: 3.5rem; margin-bottom: 0.5rem;">Andi Surya</h1>
+                <p style="font-size: 1.2rem; color: var(--color-accent);">Professional Wedding Photographer</p>
+
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <h4>5+</h4>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>120+</h4>
+                        <p>Projects Done</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>JKT</h4>
+                        <p>Based in Jakarta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About & Booking -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="blog-layout"> <!-- Reusing grid layout -->
+                <div class="content">
+                    <h2 class="mb-md">About The Photographer</h2>
+                    <p class="mb-md" style="font-size: 1.1rem; line-height: 1.8; color: #ccc;">
+                        Hi, I'm Andi. Photography has been my passion for over a decade. I specialize in capturing the
+                        raw, unfiltered emotions of weddings. My style is cinematic, moody, yet timeless. I believe
+                        every couple has a unique story, and my camera is the pen I use to write it.
+                    </p>
+                    <p class="mb-lg" style="font-size: 1.1rem; line-height: 1.8; color: #ccc;">
+                        Available for destination weddings and pre-wedding shoots across Indonesia and Southeast Asia.
+                    </p>
+
+                    <h2 class="mb-md">Portfolio</h2>
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 1"></div>
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 2"></div>
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 3"></div>
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 4"></div>
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 5"></div>
+                        <div class="portfolio-item"><img src="assets/images/placeholder.svg" alt="Portfolio 6"></div>
+                    </div>
+                </div>
+
+                <aside class="sidebar" style="margin-top: 0;">
+                    <div class="step-card" style="text-align: left; background: #1a1a1a; padding: 2rem;">
+                        <h3 class="mb-sm">Book Andi Surya</h3>
+                        <p class="mb-md" style="color: #aaa;">Starting from IDR 15.000.000</p>
+
+                        <form id="bookingForm" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div>
+                                <label
+                                    style="color: #aaa; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Nama
+                                    (Required)</label>
+                                <input type="text" name="name" required class="search-input" placeholder="Nama Anda">
+                            </div>
+
+                            <div>
+                                <label
+                                    style="color: #aaa; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Email
+                                    (Required)</label>
+                                <input type="email" name="email" required class="search-input"
+                                    placeholder="email@example.com">
+                            </div>
+
+                            <div>
+                                <label
+                                    style="color: #aaa; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">No.
+                                    WhatsApp (Optional)</label>
+                                <input type="tel" name="whatsapp" class="search-input" placeholder="0812...">
+                            </div>
+
+                            <div>
+                                <label
+                                    style="color: #aaa; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Pilih
+                                    Paket</label>
+                                <select name="packageType" class="search-input">
+                                    <option value="Basic Paket">Basic Paket</option>
+                                    <option value="Mid Paket">Mid Paket</option>
+                                    <option value="Full Paket">Full Paket</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label
+                                    style="color: #aaa; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Pesan
+                                    (Required)</label>
+                                <textarea name="message" required class="search-input" rows="5"
+                                    placeholder="Ceritakan kebutuhan photoshoot Anda..."></textarea>
+                            </div>
+
+                            <div id="formFeedback"
+                                style="display: none; padding: 1rem; margin-bottom: 1rem; border-radius: 4px;"></div>
+
+                            <button type="submit" id="submitBtn" class="btn btn-primary"
+                                style="width: 100%; text-align: center;">Kirim Booking</button>
+                        </form>
+
+                        <div style="margin-top: 2rem; border-top: 1px solid #333; padding-top: 1rem;">
+                            <p style="color: #aaa; font-size: 0.9rem;">Or contact directly:</p>
+                            <p style="color: #fff; margin-top: 0.5rem;">+62 812 3456 7890</p>
+                            <p style="color: #fff;">hello@andisurya.com</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Creative Photographer Talent Indonesia.</p>
+        </div>
+    </footer>
+
+    <script src="js/loader.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const form = document.getElementById('bookingForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const feedback = document.getElementById('formFeedback');
+
+        if (form) {
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                // Loading State
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Mengirim...';
+                feedback.style.display = 'none';
+
+                const formData = new FormData(form);
+                const data = Object.fromEntries(formData.entries());
+
+                try {
+                    const response = await fetch('/api/send-message', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(data)
+                    });
+
+                    const result = await response.json();
+
+                    if (response.ok && result.success) {
+                        // Success
+                        feedback.style.display = 'block';
+                        feedback.style.backgroundColor = 'rgba(40, 167, 69, 0.2)';
+                        feedback.style.color = '#28a745';
+                        feedback.textContent = 'Pesan berhasil dikirim! Kami akan segera menghubungi Anda.';
+                        form.reset();
+                    } else {
+                        // Error from server
+                        throw new Error(result.error || 'Gagal mengirim pesan.');
+                    }
+                } catch (error) {
+                    // Network or other error
+                    feedback.style.display = 'block';
+                    feedback.style.backgroundColor = 'rgba(220, 53, 69, 0.2)';
+                    feedback.style.color = '#dc3545';
+                    feedback.textContent = error.message;
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Kirim Booking';
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
